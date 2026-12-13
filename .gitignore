@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+**/.env
+backend/*.db
+backend/*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
